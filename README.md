@@ -146,8 +146,8 @@
 <br/>
 <!--START_SECTION:activity-->
 
-1. ℹ️ Labeled issue [#47](https://github.com/Dexters-Hub/kalkandam/issues/47) in [Dexters-Hub/kalkandam](https://github.com/Dexters-Hub/kalkandam)
-2. ❗ Opened issue [#47](https://github.com/Dexters-Hub/kalkandam/issues/47) in [Dexters-Hub/kalkandam](https://github.com/Dexters-Hub/kalkandam)
-3. ❌ Closed PR [#13](https://github.com/TH-Activities/saturday-hack-night-dialogflow/pull/13) in [TH-Activities/saturday-hack-night-dialogflow](https://github.com/TH-Activities/saturday-hack-night-dialogflow)
-4. 🎉 Merged PR [#45](https://github.com/Dexters-Hub/kalkandam/pull/45) in [Dexters-Hub/kalkandam](https://github.com/Dexters-Hub/kalkandam)
+1. 🎉 Merged PR [#51](https://github.com/Dexters-Hub/kalkandam/pull/51) in [Dexters-Hub/kalkandam](https://github.com/Dexters-Hub/kalkandam)
+2. 🔒 Closed issue [#47](https://github.com/Dexters-Hub/kalkandam/issues/47) in [Dexters-Hub/kalkandam](https://github.com/Dexters-Hub/kalkandam)
+3. 🎉 Merged PR [#50](https://github.com/Dexters-Hub/kalkandam/pull/50) in [Dexters-Hub/kalkandam](https://github.com/Dexters-Hub/kalkandam)
+4. 🎉 Merged PR [#53](https://github.com/Dexters-Hub/kalkandam/pull/53) in [Dexters-Hub/kalkandam](https://github.com/Dexters-Hub/kalkandam)
 <!--END_SECTION:activity-->
